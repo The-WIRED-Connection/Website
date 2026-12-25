@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The WIRED: anime player and manga reader</title>
+<meta name="description" content="A free, open-source app for Windows, Linux and Android to watch anime and read manga from your own files, links and extensions.">
+<meta name="theme-color" content="#18192e">
+<link rel="canonical" href="https://thewired.khalil56.net/">
+<link rel="alternate" hreflang="en" href="https://thewired.khalil56.net/">
+<link rel="alternate" hreflang="ar" href="https://thewired.khalil56.net/ar/">
+<link rel="alternate" hreflang="ru" href="https://thewired.khalil56.net/ru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The WIRED">
+<meta property="og:title" content="The WIRED: anime player and manga reader">
+<meta property="og:description" content="A free, open-source app for Windows, Linux and Android to watch anime and read manga from your own files, links and extensions.">
+<meta property="og:url" content="https://thewired.khalil56.net/">
+<meta property="og:image" content="https://thewired.khalil56.net/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="fonts/handjet-latin-round.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="sky.js" defer></script>
+<script src="player.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="logo.gif" width="40" height="40" alt="">The WIRED</a>
+  <nav aria-label="Pages">
+    <a href="#features">Features</a>
+    <a href="#player">Player</a>
+    <a href="#themes">Themes</a>
+    <a href="#download">Download</a>
+    <a href="#faq">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://github.com/The-WIRED-Connection/TheWIRED">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Languages">
+    <a href="index.html" lang="en" hreflang="en" aria-current="true">English</a>
+    <a href="ar/index.html" lang="ar" hreflang="ar">العربية</a>
+    <a href="ru/index.html" lang="ru" hreflang="ru">Русский</a>
+  </nav>
+</header>
+<main id="main">
+<section class="wrap hero" data-scene="orbit">
+  <div data-clear>
+    <h1>Watch anime, read manga and never lose your place</h1>
+    <p>The WIRED is a free, open-source app for Windows, Linux and Android. It keeps your watchlist, your manga and the weekly schedule together, and plays episodes from your own files, links and extensions.</p>
+    <p class="note">The app comes without videos, manga chapters or a torrent index. Use only media you have permission to access or share.</p>
+    <div class="go">
+      <a class="main" id="get" href="https://github.com/The-WIRED-Connection/TheWIRED/releases">Download</a>
+      <a href="https://github.com/The-WIRED-Connection/TheWIRED">Source code</a>
+    </div>
+    <p class="under"><a href="#download">Requirements and install steps</a></p>
+  </div>
+  <div class="stage" data-orbit>
+  <figure class="win on" data-win="series">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;SERIES.EXE</span></div>
+    <div class="screen"><img src="shots/series-en.webp" width="1518" height="870" fetchpriority="high" alt="An anime’s page in the app: its cover, description and episode cards"></div>
+  </figure>
+    <canvas aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<section class="wrap" id="features">
+  <h2 data-clear>What it does</h2>
+  <div class="cascade">
+  <div class="say" data-scene="waves"><div data-clear>
+    <h3>Follow a season</h3>
+    <p>Rankings, upcoming shows and a weekly calendar with air times in your own time zone. Each card counts down to its episode.</p>
+  </div></div>
+  <figure class="win" data-win="calendar">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;CALENDAR.EXE</span></div>
+    <div class="screen"><img src="shots/calendar-en.webp" width="1518" height="870" loading="lazy" decoding="async" alt="The weekly calendar in the app: seven days of shows with episode numbers and air times"></div>
+  </figure>
+  <div class="say" data-scene="galaxy"><div data-clear>
+    <h3>Choose what to play</h3>
+    <p>Open an episode and choose a source: a file on your device, a link, or an extension you trust. The gear beside Play attaches SRT, ASS or VTT subtitles.</p>
+  </div></div>
+  <figure class="win" data-win="episode">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;EPISODE.EXE</span></div>
+    <div class="screen"><img src="shots/episode-en.webp" width="1518" height="870" loading="lazy" decoding="async" alt="An episode’s page in the app: a source, its subtitles and the rating"></div>
+  </figure>
+  <div class="say" data-scene="earth"><div data-clear>
+    <h3>Save it for later</h3>
+    <p>Download episodes to watch without a connection, or open a magnet link and watch while it downloads. Speed, time left, peers and trackers are all in one place.</p>
+  </div></div>
+  <figure class="win" data-win="downloads">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;DOWNLOADS.EXE</span></div>
+    <div class="screen"><img src="shots/downloads-en.webp" width="1518" height="870" loading="lazy" decoding="async" alt="The downloads page in the app, with the dotted Earth in its corner"></div>
+  </figure>
+  <div class="say" data-scene="saturn"><div data-clear>
+    <h3>Keep your lists</h3>
+    <p>On your device, in your linked AniList, MyAnimeList or Kitsu account, or in your own Google Drive. Your profile adds up what you have watched.</p>
+  </div></div>
+  <figure class="win" data-win="profile">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;PROFILE.EXE</span></div>
+    <div class="screen"><img src="shots/profile-en.webp" width="1518" height="870" loading="lazy" decoding="async" alt="A profile in the app with the number of episodes and the time watched"></div>
+  </figure>
+  </div>
+  <ul class="more" data-clear>
+    <li><strong>Pick up where you stopped</strong> The app remembers your position in every episode and what comes next.</li>
+    <li><strong>Read manga</strong> Open a CBZ or ZIP archive and mark chapters as read.</li>
+    <li><strong>Search by image</strong> Find an anime from a single frame with trace.moe.</li>
+    <li><strong>Three languages</strong> English, Arabic and Russian. In Arabic the sidebar moves to the right.</li>
+  </ul>
+</section>
+
+<section class="wrap" id="player" data-scene="web">
+  <div class="intro" data-clear>
+    <h2>Try the player here</h2>
+    <p>Click the player and use your keyboard, or press the keys below it. They do the same in the app, on an Arabic or Russian keyboard too.</p>
+  </div>
+  <div class="cinema">
+  <figure class="win on" data-win="player">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;PLAYER.EXE</span></div>
+    <div class="screen"><img src="shots/watch-en.webp" width="1518" height="870" loading="lazy" decoding="async" alt="The app’s player: the video, its progress and the buttons below it"></div>
+  </figure>
+    <div class="with" data-clear>
+      <h3>Watch together</h3>
+      <p>Share a room code. Pausing, seeking and changing the episode reach everyone in the room. The small window is a friend’s screen: pause either one.</p>
+    </div>
+  </div>
+  <details class="list">
+    <summary>All shortcuts as a list</summary>
+    <div class="wide"><table>
+      <thead><tr><th>Keys</th><th>What they do</th></tr></thead>
+      <tbody>
+      <tr><td><kbd dir="ltr">Space</kbd> <kbd dir="ltr">K</kbd></td><td>Play or pause</td></tr>
+      <tr><td><kbd dir="ltr">←</kbd> <kbd dir="ltr">→</kbd> <kbd dir="ltr">J</kbd> <kbd dir="ltr">L</kbd></td><td>Seek by the configured step (5 s by default) or by 10 s</td></tr>
+      <tr><td><kbd dir="ltr">↑</kbd> <kbd dir="ltr">↓</kbd> <kbd dir="ltr">M</kbd></td><td>Volume up and down, mute</td></tr>
+      <tr><td><kbd dir="ltr">F</kbd> <kbd dir="ltr">F11</kbd> <kbd dir="ltr">Esc</kbd></td><td>Fullscreen. Esc leaves it, then shrinks the player</td></tr>
+      <tr><td><kbd dir="ltr">N</kbd> <kbd dir="ltr">B</kbd> <kbd dir="ltr">E</kbd></td><td>Next and previous episode, episode list</td></tr>
+      <tr><td><kbd dir="ltr">S</kbd></td><td>Skip intro or outro, or jump forward 85 s without markers</td></tr>
+      <tr><td><kbd dir="ltr">C</kbd> <kbd dir="ltr">A</kbd></td><td>Cycle subtitles or audio tracks</td></tr>
+      <tr><td><kbd dir="ltr">[</kbd> <kbd dir="ltr">]</kbd> <kbd dir="ltr">Backspace</kbd></td><td>Slower, faster, reset speed</td></tr>
+      <tr><td><kbd dir="ltr">0</kbd> … <kbd dir="ltr">9</kbd> <kbd dir="ltr">Home</kbd> <kbd dir="ltr">End</kbd></td><td>Jump to 0–90%, the start, or near the end</td></tr>
+      <tr><td><kbd dir="ltr">,</kbd> <kbd dir="ltr">.</kbd> <kbd dir="ltr">Ctrl+S</kbd></td><td>One frame back or forward, take a screenshot</td></tr>
+      <tr><td><kbd dir="ltr">I</kbd> <kbd dir="ltr">?</kbd></td><td>Playback statistics, this list</td></tr>
+      <tr><td><kbd dir="ltr">Ctrl+K</kbd> <kbd dir="ltr">Ctrl+,</kbd> <kbd dir="ltr">Alt+←</kbd> <kbd dir="ltr">Ctrl+Q</kbd></td><td>Anywhere in the app: search, settings, back, quit</td></tr>
+      </tbody>
+    </table></div>
+    <p>On Android, double-tap either side of the video to seek and hold for double speed.</p>
+  </details>
+</section>
+
+<section class="wrap" id="themes" data-scene="galaxy">
+  <div class="intro" data-clear>
+    <h2>Change its colours</h2>
+    <p>The app has six built-in themes, and on desktop you can add your own as a CSS file. Pick one and this page wears it.</p>
+  </div>
+  <ul class="skins">
+    <li data-theme="rose"><strong>Wired Rose</strong> <span>Extra</span><i></i></li>
+    <li data-theme="blackout"><strong>Blackout</strong> <span>Default</span><i></i></li>
+    <li data-theme="whiteout"><strong>Whiteout</strong> <span>Light</span><i></i></li>
+    <li data-theme="catppuccin"><strong>Catppuccin</strong><i></i></li>
+    <li data-theme="dracula"><strong>Dracula</strong><i></i></li>
+    <li data-theme="gruvbox"><strong>Gruvbox</strong><i></i></li>
+    <li data-theme="lavender"><strong>Lavender</strong><i></i></li>
+  </ul>
+  <div class="after">
+    <p data-clear>Wired Rose, the one in the screenshots, is an extra file. <a href="https://github.com/The-WIRED-Connection/.github/blob/main/profile/assets/wired-rose.css">Get it from GitHub</a>, then open Settings → Interface → Open the themes folder.</p>
+  <figure class="win on" data-win="themes">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;THEMES.EXE</span></div>
+    <div class="screen"><img src="shots/themes-en.webp" width="1518" height="870" loading="lazy" decoding="async" alt="The theme settings in the app, with Wired Rose chosen"></div>
+  </figure>
+  </div>
+</section>
+
+<section class="wrap" id="terminal" data-scene="saturn" hidden>
+  <div class="intro" data-clear>
+    <h2>Or just type</h2>
+    <p>This window takes commands. Start with <code dir="ltr">help</code>. A few are not on its list.</p>
+  </div>
+</section>
+
+<section class="wrap" id="download" data-scene="planet">
+  <div class="intro" data-clear>
+    <h2>Install it</h2>
+    <p>The files are on GitHub. Open the release you want, expand <b dir="ltr">Assets</b> and take the one for your system.</p>
+  </div>
+  <div class="win on install" data-win="install">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;INSTALL.EXE</span></div>
+    <div class="sheets">
+    <section id="windows">
+      <h3 dir="ltr">Windows</h3>
+      <dl><div><dt>Needs</dt><dd>Windows 10 or 11, x64</dd></div><div><dt>File</dt><dd><code dir="ltr">.exe</code></dd></div></dl>
+      <ol>
+        <li>Run the file that ends in <code dir="ltr">-setup.exe</code>, approve the administrator prompt and choose Arabic, English or Russian.</li>
+        <li>It goes into <code dir="ltr">C:&#92;Program Files&#92;TheWIRED</code> unless you choose another folder.</li>
+        <li>When the green update button appears in the sidebar, it downloads the new version and checks it before installing.</li>
+      </ol>
+    </section>
+    <section id="linux">
+      <h3 dir="ltr">Linux</h3>
+      <dl><div><dt>Needs</dt><dd>x86_64, glibc 2.35+, X11 or Wayland, Vulkan</dd></div><div><dt>File</dt><dd><code dir="ltr">.deb</code> <code dir="ltr">.tar.gz</code></dd></div></dl>
+      <h4>Debian, Ubuntu, Mint</h4>
+      <p>apt brings the libraries it needs.</p>
+      <pre dir="ltr" tabindex="0"><code>sudo apt install ./the-wired_0.93.56a_amd64.deb</code></pre>
+      <h4>Other distributions</h4>
+      <p>Install the libraries, then unpack the archive and run its script.</p>
+      <pre dir="ltr" tabindex="0"><code><i># Fedora</i>
+sudo dnf install mpv-libs libxkbcommon-x11 openssl-libs vulkan-loader google-noto-sans-arabic-fonts</code></pre>
+      <pre dir="ltr" tabindex="0"><code><i># Arch</i>
+sudo pacman -S mpv libxkbcommon-x11 vulkan-icd-loader noto-fonts</code></pre>
+      <pre dir="ltr" tabindex="0"><code>tar -xzf TheWIRED-0.93.56a-x86_64.tar.gz
+bash TheWIRED-0.93.56a-x86_64/install.sh</code></pre>
+      <p>Replace <code dir="ltr">0.93.56a</code> with the version you downloaded.</p>
+    </section>
+    <section id="android">
+      <h3 dir="ltr">Android</h3>
+      <dl><div><dt>Needs</dt><dd>Android 8+, arm64-v8a, Vulkan</dd></div><div><dt>File</dt><dd><code dir="ltr">.apk</code></dd></div></dl>
+      <ol>
+        <li>Download the APK on your phone, open it from Files and follow the system installer. The player is inside the package.</li>
+        <li>Double-tap either side of the video to seek, and hold for double speed.</li>
+        <li>Updates need the same signing key, so take them from the same place.</li>
+      </ol>
+    </section>
+    </div>
+    <p class="go"><a class="main" href="https://github.com/The-WIRED-Connection/TheWIRED/releases">Open the downloads</a></p>
+  </div>
+</section>
+
+<section class="wrap" id="google" data-scene="stars">
+  <div data-clear>
+  <h2>Why the app offers to sign in with Google</h2>
+  <p>Cloud sync is optional. It makes your lists and settings the same on all of your devices, and it keeps them in your own Google Drive because The WIRED has no server. Everything else in the app works without signing in.</p>
+  <dl class="facts">
+    <div><dt>What it asks for</dt><dd>A hidden folder in your Google Drive that belongs to this app alone (the permission <bdi>drive.appdata</bdi>), and the email address of the account, so the app can show which one is connected.</dd></div>
+    <div><dt>What it keeps there</dt><dd>Your lists, favourites, ratings, watched episodes, positions, profile, comments and reviews, settings, and the names of your extensions.</dd></div>
+    <div><dt>What it cannot see</dt><dd>Your other files in Google Drive, your mail, your contacts, or anything else in your Google account.</dd></div>
+    <div><dt>Who else gets it</dt><dd>Nobody. It goes from your device to your Google Drive and back.</dd></div>
+  </dl>
+  <p><a href="privacy.html">Read the privacy policy</a></p>
+  </div>
+</section>
+
+<section class="wrap" id="faq">
+  <div data-clear>
+  <h2>Questions</h2>
+  <details>
+    <summary>What if the player shows a black screen?</summary>
+    <p>Open Settings → Player → Player status and turn on “Play inside the app”. Try turning off hardware decoding, then play the video again. On desktop you can also switch between mpv and VLC there, or use an external player. If libmpv is missing on Linux, install the libraries listed <a href="#download">with the install steps</a>.</p>
+  </details>
+  <details>
+    <summary>When does an episode count as watched?</summary>
+    <p>If the watch history is on, the app records the episode on your device as the video loads. AniList, MyAnimeList and Kitsu follow your progress in the video or what you mark by hand. If something is missing, look in Settings → Sync accounts.</p>
+  </details>
+  <details>
+    <summary>Where are my settings, files and themes?</summary>
+    <div class="wide rows"><table>
+      <thead><tr><th>What</th><th>Windows</th><th>Linux</th><th>Android</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Settings and session</th><td data-what="Windows"><code dir="ltr">%APPDATA%&#92;the-wired&#92;config.json</code></td><td data-what="Linux"><code dir="ltr">~/.config/the-wired/config.json</code></td><td data-what="Android">The app’s private storage</td></tr>
+      <tr><th scope="row">Cache</th><td data-what="Windows"><code dir="ltr">%LOCALAPPDATA%&#92;the-wired</code></td><td data-what="Linux"><code dir="ltr">~/.cache/the-wired</code></td><td data-what="Android">The app’s cache</td></tr>
+      <tr><th scope="row">Downloads</th><td data-what="Windows"><code dir="ltr">Videos&#92;TheWIRED</code></td><td data-what="Linux"><code dir="ltr">~/Videos/TheWIRED</code></td><td data-what="Android"><code dir="ltr">Movies/TheWIRED</code></td></tr>
+      <tr><th scope="row">Screenshots</th><td data-what="Windows"><code dir="ltr">Pictures&#92;TheWIRED</code></td><td data-what="Linux"><code dir="ltr">~/Pictures/TheWIRED</code></td><td data-what="Android"><code dir="ltr">Pictures/TheWIRED</code></td></tr>
+      <tr><th scope="row">Themes</th><td data-what="Windows"><code dir="ltr">%APPDATA%&#92;the-wired&#92;skins</code></td><td data-what="Linux"><code dir="ltr">~/.config/the-wired/skins</code></td><td data-what="Android">—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Keep <code dir="ltr">config.json</code> to yourself: it can hold your sign-ins.</p>
+  </details>
+  <details>
+    <summary>Why is the home page empty, or why won’t an episode play?</summary>
+    <p>Check your connection and refresh the page. If it is one episode, try another source or quality. If Arabic text is missing on Linux, install the Noto Arabic fonts and restart the app. If it still fails, <a href="https://github.com/The-WIRED-Connection/TheWIRED/issues">report it with the steps that lead there</a>.</p>
+  </details>
+  </div>
+</section>
+</main>
+<footer data-scene="waves">
+  <div class="wrap" data-clear>
+    <span>Free software under GPL-3.0-or-later, by <a href="https://khalil56.net">khalil_56</a></span>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://github.com/The-WIRED-Connection/TheWIRED/issues">Report a problem</a>
+    <a href="https://discord.gg/mFxBQkGDeC">Discord</a>
+  </div>
+</footer>
+</body>
+</html>
