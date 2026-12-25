@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The WIRED: плеер для аниме и читалка манги</title>
+<meta name="description" content="Бесплатное приложение с открытым кодом для Windows, Linux и Android: смотрите аниме и читайте мангу из своих файлов, ссылок и расширений.">
+<meta name="theme-color" content="#18192e">
+<link rel="canonical" href="https://thewired.khalil56.net/ru/">
+<link rel="alternate" hreflang="en" href="https://thewired.khalil56.net/">
+<link rel="alternate" hreflang="ar" href="https://thewired.khalil56.net/ar/">
+<link rel="alternate" hreflang="ru" href="https://thewired.khalil56.net/ru/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The WIRED">
+<meta property="og:title" content="The WIRED: плеер для аниме и читалка манги">
+<meta property="og:description" content="Бесплатное приложение с открытым кодом для Windows, Linux и Android: смотрите аниме и читайте мангу из своих файлов, ссылок и расширений.">
+<meta property="og:url" content="https://thewired.khalil56.net/ru/">
+<meta property="og:image" content="https://thewired.khalil56.net/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico">
+<link rel="preload" href="../fonts/handjet-cyrillic-round.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../sky.js" defer></script>
+<script src="../player.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="top">
+  <a class="brand" href="index.html"><img src="../logo.gif" width="40" height="40" alt="">The WIRED</a>
+  <nav aria-label="Страницы">
+    <a href="#features">Возможности</a>
+    <a href="#player">Плеер</a>
+    <a href="#themes">Темы</a>
+    <a href="#download">Скачать</a>
+    <a href="#faq">Вопросы</a>
+    <a href="privacy.html">Конфиденциальность</a>
+    <a href="https://github.com/The-WIRED-Connection/TheWIRED">GitHub</a>
+  </nav>
+  <nav class="langs" aria-label="Языки">
+    <a href="../index.html" lang="en" hreflang="en">English</a>
+    <a href="../ar/index.html" lang="ar" hreflang="ar">العربية</a>
+    <a href="../ru/index.html" lang="ru" hreflang="ru" aria-current="true">Русский</a>
+  </nav>
+</header>
+<main id="main">
+<section class="wrap hero" data-scene="orbit">
+  <div data-clear>
+    <h1>Смотрите аниме и читайте мангу с того же места</h1>
+    <p>The WIRED — бесплатное приложение с открытым кодом для Windows, Linux и Android. В нём вместе собраны список просмотра, манга и расписание на неделю, а серии воспроизводятся из ваших файлов, ссылок и расширений.</p>
+    <p class="note">В комплекте нет видео, глав манги и каталога торрентов. Используйте только материалы, которые вам разрешено смотреть или распространять.</p>
+    <div class="go">
+      <a class="main" id="get" href="https://github.com/The-WIRED-Connection/TheWIRED/releases">Скачать</a>
+      <a href="https://github.com/The-WIRED-Connection/TheWIRED">Исходный код</a>
+    </div>
+    <p class="under"><a href="#download">Требования и установка</a></p>
+  </div>
+  <div class="stage" data-orbit>
+  <figure class="win on" data-win="series">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;SERIES.EXE</span></div>
+    <div class="screen"><img src="../shots/series-ru.webp" width="1518" height="870" fetchpriority="high" alt="Страница аниме в приложении: обложка, описание и карточки серий"></div>
+  </figure>
+    <canvas aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<section class="wrap" id="features">
+  <h2 data-clear>Что умеет приложение</h2>
+  <div class="cascade">
+  <div class="say" data-scene="waves"><div data-clear>
+    <h3>Следить за сезоном</h3>
+    <p>Рейтинги, анонсы и календарь на неделю с временем выхода серий в вашем часовом поясе. На карточке видно, сколько осталось до серии.</p>
+  </div></div>
+  <figure class="win" data-win="calendar">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;CALENDAR.EXE</span></div>
+    <div class="screen"><img src="../shots/calendar-ru.webp" width="1518" height="870" loading="lazy" decoding="async" alt="Календарь на неделю в приложении: тайтлы по дням, номера серий и время выхода"></div>
+  </figure>
+  <div class="say" data-scene="galaxy"><div data-clear>
+    <h3>Выбирать источник</h3>
+    <p>Откройте серию и выберите, откуда её показывать: файл на устройстве, ссылка или расширение, которому вы доверяете. Шестерёнка рядом с кнопкой «Воспроизвести» подключает субтитры SRT, ASS и VTT.</p>
+  </div></div>
+  <figure class="win" data-win="episode">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;EPISODE.EXE</span></div>
+    <div class="screen"><img src="../shots/episode-ru.webp" width="1518" height="870" loading="lazy" decoding="async" alt="Страница серии в приложении: источник, субтитры и оценка"></div>
+  </figure>
+  <div class="say" data-scene="earth"><div data-clear>
+    <h3>Сохранять на потом</h3>
+    <p>Скачивайте серии и смотрите без интернета или откройте magnet-ссылку и смотрите по мере загрузки. Скорость, оставшееся время, пиры и трекеры собраны в одном месте.</p>
+  </div></div>
+  <figure class="win" data-win="downloads">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;DOWNLOADS.EXE</span></div>
+    <div class="screen"><img src="../shots/downloads-ru.webp" width="1518" height="870" loading="lazy" decoding="async" alt="Страница загрузок в приложении, в углу — Земля из точек"></div>
+  </figure>
+  <div class="say" data-scene="saturn"><div data-clear>
+    <h3>Хранить списки</h3>
+    <p>На устройстве, в привязанном аккаунте AniList, MyAnimeList или Kitsu либо в вашем Google Drive. В профиле видна статистика просмотра.</p>
+  </div></div>
+  <figure class="win" data-win="profile">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;PROFILE.EXE</span></div>
+    <div class="screen"><img src="../shots/profile-ru.webp" width="1518" height="870" loading="lazy" decoding="async" alt="Профиль в приложении: число серий и время просмотра"></div>
+  </figure>
+  </div>
+  <ul class="more" data-clear>
+    <li><strong>Продолжать с того же места</strong> Приложение помнит позицию в каждой серии и какая серия следующая.</li>
+    <li><strong>Читать мангу</strong> Откройте архив CBZ или ZIP и отмечайте прочитанные главы.</li>
+    <li><strong>Искать по кадру</strong> Узнайте аниме по одному кадру с помощью trace.moe.</li>
+    <li><strong>Говорить на трёх языках</strong> Русский, английский и арабский. В арабском боковая панель переходит вправо.</li>
+  </ul>
+</section>
+
+<section class="wrap" id="player" data-scene="web">
+  <div class="intro" data-clear>
+    <h2>Попробуйте плеер прямо здесь</h2>
+    <p>Щёлкните по плееру и нажимайте клавиши на клавиатуре или на рисунке ниже. В приложении они работают так же, и в русской, и в арабской раскладке.</p>
+  </div>
+  <div class="cinema">
+  <figure class="win on" data-win="player">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;PLAYER.EXE</span></div>
+    <div class="screen"><img src="../shots/watch-ru.webp" width="1518" height="870" loading="lazy" decoding="async" alt="Плеер приложения: видео, шкала времени и кнопки под ней"></div>
+  </figure>
+    <div class="with" data-clear>
+      <h3>Смотрите вместе</h3>
+      <p>Поделитесь кодом комнаты: пауза, перемотка и смена серии сработают у всех. Маленькое окно — экран друга: поставьте на паузу любой из двух.</p>
+    </div>
+  </div>
+  <details class="list">
+    <summary>Все клавиши списком</summary>
+    <div class="wide"><table>
+      <thead><tr><th>Клавиши</th><th>Что делают</th></tr></thead>
+      <tbody>
+      <tr><td><kbd dir="ltr">Пробел</kbd> <kbd dir="ltr">K</kbd></td><td>Пуск или пауза</td></tr>
+      <tr><td><kbd dir="ltr">←</kbd> <kbd dir="ltr">→</kbd> <kbd dir="ltr">J</kbd> <kbd dir="ltr">L</kbd></td><td>Перемотка на заданный шаг (по умолчанию 5 с) или на 10 с</td></tr>
+      <tr><td><kbd dir="ltr">↑</kbd> <kbd dir="ltr">↓</kbd> <kbd dir="ltr">M</kbd></td><td>Громче, тише, без звука</td></tr>
+      <tr><td><kbd dir="ltr">F</kbd> <kbd dir="ltr">F11</kbd> <kbd dir="ltr">Esc</kbd></td><td>Во весь экран. Esc выходит из него, затем сворачивает плеер</td></tr>
+      <tr><td><kbd dir="ltr">N</kbd> <kbd dir="ltr">B</kbd> <kbd dir="ltr">E</kbd></td><td>Следующая и предыдущая серия, список серий</td></tr>
+      <tr><td><kbd dir="ltr">S</kbd></td><td>Пропустить опенинг или эндинг, а без отметок — 85 с вперёд</td></tr>
+      <tr><td><kbd dir="ltr">C</kbd> <kbd dir="ltr">A</kbd></td><td>Сменить субтитры или звуковую дорожку</td></tr>
+      <tr><td><kbd dir="ltr">[</kbd> <kbd dir="ltr">]</kbd> <kbd dir="ltr">Backspace</kbd></td><td>Медленнее, быстрее, обычная скорость</td></tr>
+      <tr><td><kbd dir="ltr">0</kbd> … <kbd dir="ltr">9</kbd> <kbd dir="ltr">Home</kbd> <kbd dir="ltr">End</kbd></td><td>Перейти к 0–90%, в начало или почти в конец</td></tr>
+      <tr><td><kbd dir="ltr">,</kbd> <kbd dir="ltr">.</kbd> <kbd dir="ltr">Ctrl+S</kbd></td><td>Кадр назад или вперёд, снимок экрана</td></tr>
+      <tr><td><kbd dir="ltr">I</kbd> <kbd dir="ltr">?</kbd></td><td>Статистика воспроизведения, этот список</td></tr>
+      <tr><td><kbd dir="ltr">Ctrl+K</kbd> <kbd dir="ltr">Ctrl+,</kbd> <kbd dir="ltr">Alt+←</kbd> <kbd dir="ltr">Ctrl+Q</kbd></td><td>Везде в приложении: поиск, настройки, назад, выход</td></tr>
+      </tbody>
+    </table></div>
+    <p>На Android дважды коснитесь края видео, чтобы перемотать, или удерживайте палец для двойной скорости.</p>
+  </details>
+</section>
+
+<section class="wrap" id="themes" data-scene="galaxy">
+  <div class="intro" data-clear>
+    <h2>Смените цвета</h2>
+    <p>В приложении шесть встроенных тем, а на компьютере можно добавить свою в файле CSS. Выберите тему, и эта страница её наденет.</p>
+  </div>
+  <ul class="skins">
+    <li data-theme="rose"><strong>Wired Rose</strong> <span>Отдельно</span><i></i></li>
+    <li data-theme="blackout"><strong>Blackout</strong> <span>По умолчанию</span><i></i></li>
+    <li data-theme="whiteout"><strong>Whiteout</strong> <span>Светлая</span><i></i></li>
+    <li data-theme="catppuccin"><strong>Catppuccin</strong><i></i></li>
+    <li data-theme="dracula"><strong>Dracula</strong><i></i></li>
+    <li data-theme="gruvbox"><strong>Gruvbox</strong><i></i></li>
+    <li data-theme="lavender"><strong>Lavender</strong><i></i></li>
+  </ul>
+  <div class="after">
+    <p data-clear>Wired Rose со снимков экрана — дополнительный файл. <a href="https://github.com/The-WIRED-Connection/.github/blob/main/profile/assets/wired-rose.css">Возьмите его на GitHub</a>, затем откройте «Настройки → Интерфейс → Открыть папку тем».</p>
+  <figure class="win on" data-win="themes">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;THEMES.EXE</span></div>
+    <div class="screen"><img src="../shots/themes-ru.webp" width="1518" height="870" loading="lazy" decoding="async" alt="Настройки тем в приложении, выбрана Wired Rose"></div>
+  </figure>
+  </div>
+</section>
+
+<section class="wrap" id="terminal" data-scene="saturn" hidden>
+  <div class="intro" data-clear>
+    <h2>Или введите команду</h2>
+    <p>Это окно понимает команды. Начните с <code dir="ltr">help</code>. В списке есть не все.</p>
+  </div>
+</section>
+
+<section class="wrap" id="download" data-scene="planet">
+  <div class="intro" data-clear>
+    <h2>Установите его</h2>
+    <p>Файлы лежат на GitHub. Откройте нужный выпуск, разверните <b dir="ltr">Assets</b> и возьмите файл для своей системы.</p>
+  </div>
+  <div class="win on install" data-win="install">
+    <div class="bar" dir="ltr"><span>C:&#92;WIRED&#92;INSTALL.EXE</span></div>
+    <div class="sheets">
+    <section id="windows">
+      <h3 dir="ltr">Windows</h3>
+      <dl><div><dt>Нужно</dt><dd>Windows 10 или 11, x64</dd></div><div><dt>Файл</dt><dd><code dir="ltr">.exe</code></dd></div></dl>
+      <ol>
+        <li>Запустите файл, который заканчивается на <code dir="ltr">-setup.exe</code>, подтвердите запрос прав администратора и выберите русский, английский или арабский.</li>
+        <li>Программа ставится в <code dir="ltr">C:&#92;Program Files&#92;TheWIRED</code>, если не выбрать другую папку.</li>
+        <li>Когда на боковой панели появится зелёная кнопка обновления, она скачает новую версию и проверит её перед установкой.</li>
+      </ol>
+    </section>
+    <section id="linux">
+      <h3 dir="ltr">Linux</h3>
+      <dl><div><dt>Нужно</dt><dd>x86_64, glibc 2.35+, X11 или Wayland, Vulkan</dd></div><div><dt>Файл</dt><dd><code dir="ltr">.deb</code> <code dir="ltr">.tar.gz</code></dd></div></dl>
+      <h4>Debian, Ubuntu, Mint</h4>
+      <p>Нужные библиотеки поставит apt.</p>
+      <pre dir="ltr" tabindex="0"><code>sudo apt install ./the-wired_0.93.56a_amd64.deb</code></pre>
+      <h4>Другие дистрибутивы</h4>
+      <p>Установите библиотеки, затем распакуйте архив и запустите его скрипт.</p>
+      <pre dir="ltr" tabindex="0"><code><i># Fedora</i>
+sudo dnf install mpv-libs libxkbcommon-x11 openssl-libs vulkan-loader google-noto-sans-arabic-fonts</code></pre>
+      <pre dir="ltr" tabindex="0"><code><i># Arch</i>
+sudo pacman -S mpv libxkbcommon-x11 vulkan-icd-loader noto-fonts</code></pre>
+      <pre dir="ltr" tabindex="0"><code>tar -xzf TheWIRED-0.93.56a-x86_64.tar.gz
+bash TheWIRED-0.93.56a-x86_64/install.sh</code></pre>
+      <p>Вместо <code dir="ltr">0.93.56a</code> подставьте скачанную версию.</p>
+    </section>
+    <section id="android">
+      <h3 dir="ltr">Android</h3>
+      <dl><div><dt>Нужно</dt><dd>Android 8+, arm64-v8a, Vulkan</dd></div><div><dt>Файл</dt><dd><code dir="ltr">.apk</code></dd></div></dl>
+      <ol>
+        <li>Скачайте APK на телефон, откройте его в «Файлах» и следуйте указаниям системы. Плеер уже внутри.</li>
+        <li>Дважды коснитесь края видео, чтобы перемотать, или удерживайте палец для двойной скорости.</li>
+        <li>Для обновления нужен тот же ключ подписи, поэтому берите новые версии там же.</li>
+      </ol>
+    </section>
+    </div>
+    <p class="go"><a class="main" href="https://github.com/The-WIRED-Connection/TheWIRED/releases">Открыть загрузки</a></p>
+  </div>
+</section>
+
+<section class="wrap" id="google" data-scene="stars">
+  <div data-clear>
+  <h2>Зачем приложение предлагает войти через Google</h2>
+  <p>Облачная синхронизация необязательна. Она делает списки и настройки одинаковыми на всех ваших устройствах и хранит их в вашем Google Drive, потому что у The WIRED нет своего сервера. Всё остальное работает без входа.</p>
+  <dl class="facts">
+    <div><dt>Что запрашивается</dt><dd>Скрытая папка в вашем Google Drive, которая принадлежит только этому приложению (разрешение <bdi>drive.appdata</bdi>), и адрес почты аккаунта, чтобы показать, какой из них подключён.</dd></div>
+    <div><dt>Что там хранится</dt><dd>Списки, избранное, оценки, просмотренные серии, места остановки, профиль, комментарии и отзывы, настройки и названия расширений.</dd></div>
+    <div><dt>Чего приложение не видит</dt><dd>Другие файлы в Google Drive, почту, контакты и всё остальное в вашем аккаунте Google.</dd></div>
+    <div><dt>Кто ещё получает данные</dt><dd>Никто. Они передаются с вашего устройства в ваш Google Drive и обратно.</dd></div>
+  </dl>
+  <p><a href="privacy.html">Политика конфиденциальности</a></p>
+  </div>
+</section>
+
+<section class="wrap" id="faq">
+  <div data-clear>
+  <h2>Вопросы</h2>
+  <details>
+    <summary>Что делать, если в плеере чёрный экран?</summary>
+    <p>Откройте «Настройки → Плеер → Состояние плеера» и включите «Воспроизводить в программе». Попробуйте выключить аппаратное декодирование и запустить видео заново. На компьютере там же можно переключиться между mpv и VLC или выбрать внешний плеер. Если на Linux нет libmpv, установите библиотеки из <a href="#download">шагов установки</a>.</p>
+  </details>
+  <details>
+    <summary>Когда серия считается просмотренной?</summary>
+    <p>Если история включена, приложение записывает серию на устройстве, когда загружается видео. AniList, MyAnimeList и Kitsu обновляются по ходу просмотра или по отметке вручную. Если чего-то нет, проверьте «Настройки → Синхронизация».</p>
+  </details>
+  <details>
+    <summary>Где лежат настройки, файлы и темы?</summary>
+    <div class="wide rows"><table>
+      <thead><tr><th>Данные</th><th>Windows</th><th>Linux</th><th>Android</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Настройки и сеанс</th><td data-what="Windows"><code dir="ltr">%APPDATA%&#92;the-wired&#92;config.json</code></td><td data-what="Linux"><code dir="ltr">~/.config/the-wired/config.json</code></td><td data-what="Android">Закрытое хранилище приложения</td></tr>
+      <tr><th scope="row">Кэш</th><td data-what="Windows"><code dir="ltr">%LOCALAPPDATA%&#92;the-wired</code></td><td data-what="Linux"><code dir="ltr">~/.cache/the-wired</code></td><td data-what="Android">Кэш приложения</td></tr>
+      <tr><th scope="row">Загрузки</th><td data-what="Windows"><code dir="ltr">Videos&#92;TheWIRED</code></td><td data-what="Linux"><code dir="ltr">~/Videos/TheWIRED</code></td><td data-what="Android"><code dir="ltr">Movies/TheWIRED</code></td></tr>
+      <tr><th scope="row">Снимки экрана</th><td data-what="Windows"><code dir="ltr">Pictures&#92;TheWIRED</code></td><td data-what="Linux"><code dir="ltr">~/Pictures/TheWIRED</code></td><td data-what="Android"><code dir="ltr">Pictures/TheWIRED</code></td></tr>
+      <tr><th scope="row">Темы</th><td data-what="Windows"><code dir="ltr">%APPDATA%&#92;the-wired&#92;skins</code></td><td data-what="Linux"><code dir="ltr">~/.config/the-wired/skins</code></td><td data-what="Android">—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Никому не отправляйте <code dir="ltr">config.json</code>: в нём могут быть данные входа.</p>
+  </details>
+  <details>
+    <summary>Почему главная пуста или серия не открывается?</summary>
+    <p>Проверьте подключение и обновите страницу. Если дело в одной серии, попробуйте другой источник или качество. Если проблема осталась, <a href="https://github.com/The-WIRED-Connection/TheWIRED/issues">опишите, как она появляется</a>.</p>
+  </details>
+  </div>
+</section>
+</main>
+<footer data-scene="waves">
+  <div class="wrap" data-clear>
+    <span>Свободная программа по лицензии GPL-3.0-or-later, автор <a href="https://khalil56.net">khalil_56</a></span>
+    <a href="privacy.html">Конфиденциальность</a>
+    <a href="https://github.com/The-WIRED-Connection/TheWIRED/issues">Сообщить о проблеме</a>
+    <a href="https://discord.gg/mFxBQkGDeC">Discord</a>
+  </div>
+</footer>
+</body>
+</html>
